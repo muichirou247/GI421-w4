@@ -52,6 +52,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Mushroom_001
       objectReference: {fileID: 0}
+    - target: {fileID: 3289464266404052115, guid: 25d2db3cddabd5044b15df3087fb148b, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -117,6 +121,10 @@ PrefabInstance:
     - target: {fileID: 7861008547458815447, guid: 884835f86854db845b41af58422e190b, type: 3}
       propertyPath: m_Name
       value: Mushroom4
+      objectReference: {fileID: 0}
+    - target: {fileID: 8684475290413782048, guid: 884835f86854db845b41af58422e190b, type: 3}
+      propertyPath: m_CullingMode
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
